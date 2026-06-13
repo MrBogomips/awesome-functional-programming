@@ -954,6 +954,7 @@ ___
 ### [C#](https://github.com/dotnet/roslyn)
 
 ***
+* [**Bogoware.Monads** - Result and Maybe monads for railway-oriented functional error handling in C#](https://github.com/bogoware/Monads)
 * [**language-ext** - C# functional language extensions and 'Erlang like' concurrency system](https://github.com/louthy/language-ext)
 * [**functional.net** - Library of functions and list extensions for C#](https://github.com/jallen720/functional.net)
 * [**FuncSharp** - Functional programming in C#](https://github.com/siroky/FuncSharp)
